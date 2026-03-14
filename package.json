@@ -1,0 +1,24 @@
+{
+  "name": "backend1",
+  "version": "1.0.0",
+  "main": ".eslintrc.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "\"Hue Quoc Toan\"",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/huequoctoan/backend1-CT449.git"
+  },
+  "bugs": {
+    "url": "https://github.com/huequoctoan/backend1-CT449/issues"
+  },
+  "homepage": "https://github.com/huequoctoan/backend1-CT449#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
